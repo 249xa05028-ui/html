@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Responsive web page</title>
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <style>
+            body
+            {
+                text-align: center;
+                font-family: Arial;
+                background-color: antiquewhite;
+            }
+
+            h1
+            {
+                color: crimson;
+            }
+
+            .container
+            {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+            }
+
+            .box
+            {
+                padding: 50px;
+                margin: 40px;
+                width: 300px;
+                background-color: chocolate;
+            }
+
+            /* Desktop View */
+            @media (min-width: 1200px)
+            {
+                body {
+                    background-color: lightblue;
+                }
+            }
+
+            /* Laptop View */
+            @media (min-width: 769px) and (max-width: 1199px)
+            {
+                body {
+                    background-color: lightyellow;
+                }
+
+                .box {
+                    width: 250px;
+                    margin: 20px;
+                }
+            }
+
+            /* Tablet View */
+            @media (min-width: 601px) and (max-width:768px)
+            {
+                body {
+                    background-color: lightgreen;
+                }
+
+                .container
+                {
+                    flex-wrap: wrap;
+                }
+
+                .box
+                {
+                    width: 35%;
+                    margin: 15px;
+                }
+            }
+
+            /* Mobile View */
+            @media (max-width: 600px)
+            {
+                body {
+                    background-color: blueviolet;
+                }
+
+                .container
+                {
+                    flex-direction: column;
+                    align-items: center;
+                }
+
+                .box
+                {
+                    width: 70%;
+                    margin: 10px;
+                    padding: 30px;
+                }
+            }
+
+        </style>
+    </head>
+
+    <body>
+
+        <h1>Welcome to my website</h1>
+
+        <p>This is a simple responsive web page</p>
+
+        <div class="container">
+            <div class="box">HTML</div>
+            <div class="box">CSS</div>
+            <div class="box">JavaScripts</div>
+        </div>
+
+    </body>
+</html>

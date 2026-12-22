@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Website</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+
+        /* Default CSS */
+        body {
+            margin: 0;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        header {
+            background-color: blue;
+            color: white;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .box {
+            background-color: orange;
+            padding: 30px;
+            width: 200px;
+        }
+
+        /* Mobile View */
+        @media (max-width: 600px) {
+
+            body {
+                background-color: pink;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .box {
+                width: 80%;
+            }
+        }
+
+        /* Tablet View */
+        @media (min-width: 601px) and (max-width: 768px) {
+
+            body {
+                background-color: lightgreen;
+            }
+
+            .container {
+                flex-wrap: wrap;
+            }
+
+            .box {
+                width: 35%;
+            }
+        }
+
+        /* Laptop View */
+        @media (min-width: 769px) and (max-width: 1199px) {
+
+            body {
+                background-color: lightyellow;
+            }
+
+            .box {
+                width: 200px;
+            }
+        }
+
+        /* Desktop View */
+        @media (min-width: 1200px) {
+
+            body {
+                background-color: lightblue;
+            }
+
+            .box {
+                width: 250px;
+                padding: 40px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Website</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="box">HTML</div>
+
+        <div class="box">CSS</div>
+
+        <div class="box">JavaScript</div>
+
+    </div>
+
+</body>
+</html>
