@@ -5,4 +5,4 @@ function divide(a,b,callback) {
 function display(c) {
     console.log(c);
 }
-divide(199,9,display);
+divide(144,12,display);
